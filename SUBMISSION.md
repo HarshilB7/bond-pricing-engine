@@ -2,7 +2,7 @@
 **Candidate Name:** Harshil Bisarya
 **Institution & Roll Identifier:** Vellore Institute of Technology, Chennai 23BCE1014
 **GitHub Repository Link:** https://github.com/HarshilB7/bond-pricing-engine
-**Target Commit Hash:** [Exact 7-to-40 character SHA]  
+**Target Commit Hash:** 3c61f7f466164ab4ddae1dadc7230e08ecf7f847  
 
 ## 1. Problem Definition
 Institutional fixed-income platforms require deterministic, auditable bond valuation across heterogeneous term-sheet conventions, zero-coupon curves, and primary-issuance demand dynamics. Small discrepancies in day-count fractions, stub periods, or floating-point rounding violate financial parity and risk limits, while naive scalar loops fail portfolio-scale latency SLAs. The objective is a unified engine delivering both 28-digit `Decimal` exactness and high-throughput batch analytics, alongside primary-market price elasticity of demand clearing.
