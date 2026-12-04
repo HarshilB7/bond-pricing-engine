@@ -1,7 +1,7 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine  
 **Candidate Name:** Harshil Bisarya
 **Institution & Roll Identifier:** Vellore Institute of Technology, Chennai 23BCE1014
-**GitHub Repository Link:** [URL]  
+**GitHub Repository Link:** https://github.com/HarshilB7/bond-pricing-engine
 **Target Commit Hash:** [Exact 7-to-40 character SHA]  
 
 ## 1. Problem Definition
